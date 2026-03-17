@@ -25,6 +25,19 @@ System.out.printf("Rouded (three decimal places): %.3f\n", measure);
 Locale.setDefault(Locale.US);
 System.out.printf("US decimal point: %.3f\n",measure);
 
+/*
+    O comando printf é utilizado para formatar a saída de dados, onde:
+    %s - para string   
+    %d - para inteiro 
+    %c - para caractere
+    %f - para número de ponto flutuante (decimal)
+    %.2f - para número de ponto flutuante com 2 casas decimais
+    %.3f - para número de ponto flutuante com 3 casas decimais
+    %.8f - para número de ponto flutuante com 8 casas decimais
+
+    O comando Locale.setDefault(Locale.US) é utilizado para definir o formato de saída de números decimais, onde o ponto é utilizado como separador decimal, em vez da vírgula, que é comum em alguns países.
+    como o locale é um acesso a um recurso da biblioteca nativa do java devemos importar a classe Locale do pacote java.util para utilizá-la no código.
+ */
 
  }
 }
